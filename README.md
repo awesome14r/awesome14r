@@ -1,9 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF HASHMI&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF_HASHMI&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
 
 <table>
 <tr>
 <td width="45%" align="center">
-<img src="./portrait.svg" width="450" alt="My portrait">
+<!-- <img src="./portrait.svg" width="450" alt="My portrait"> -->
 </td>
 <td width="55%" align="left">
 
