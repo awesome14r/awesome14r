@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=YOUR20%NAME&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
 
 <table>
 <tr>
@@ -43,7 +43,7 @@
 
 ---
 
-# 📊 GitHub Stats
+<!-- # 📊 GitHub Stats
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=awesome14r&show_icons=true&theme=tokyonight" height="180"/>
@@ -52,7 +52,7 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awesome14r&layout=compact&theme=tokyonight" />
-</p>
+</p> -->
 
 <!-- # 🏆 GitHub Trophies
 
@@ -60,13 +60,13 @@
 <img src="https://github-profile-trophy.vercel.app/?username=awesome14r&theme=tokyonight&no-frame=true&margin-w=8" />
 </p> -->
 
-# 📈 Contribution Graph
+<!-- # 📈 Contribution Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=awesome14r&theme=tokyo-night" width="100%"/>
 
 # 📅 Contribution Grid
 
-<img src="https://ghchart.rshah.org/00b09b/awesome14r" width="100%"/>
+<img src="https://ghchart.rshah.org/00b09b/awesome14r" width="100%"/> -->
 
 # ✍️ Random Dev Quote
 
