@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=YOUR%20NAME&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF HASHMI&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
 
 <table>
 <tr>
