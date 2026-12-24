@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b09b,100:96c93d&height=200&section=header&text=RAIF HASHMI&fontSize=50&fontColor=fff&animation=fadeIn" width="100%"/>
 
 <table>
 <tr>
@@ -7,7 +7,7 @@
 </td>
 <td width="55%" align="left">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+YOUR+NAME;Aspiring+Software+Developer;Always+Learning" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+RAIF;Aspiring+Software+Developer;Always+Learning" />
 
 <p>Building things that are useful to real people.</p>
 
