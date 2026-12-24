@@ -4,7 +4,7 @@
 <tr>
 <!-- <td width="45%" align="center">
 <!-- <img src="./portrait.svg" width="450" alt="My portrait"> -->
-</td> -->
+</td> 
 <td width="55%" align="left">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+RAIF;Aspiring+Software+Developer;Always+Learning" />
