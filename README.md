@@ -11,8 +11,7 @@
 
 <p>Building things that are useful to real people.</p>
 
-<p><code>Git</code> <code>GitHub</code></p>
-
+<p><code>C++</code> <code>Java</code> <code>Git</code> <code>GitHub</code></p>
 </td>
 </tr>
 </table>
@@ -31,16 +30,15 @@
 # 🌐 Connect With Me
 
 <p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/raif-hashmi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:raifhashmi01@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
 # 💻 Tech Stack
 
-<img src="https://skillicons.dev/icons?i=git,github" />
-
+<img src="https://skillicons.dev/icons?i=cpp,java,git,github" />
 ---
 
 
